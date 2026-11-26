@@ -1,53 +1,68 @@
-# Red and Black Cyber // Bento Template
+# 🩸 Cyber // Bento Website Template
+*Template made by AJ*
 
-A dark, editorial, bento-box landing page featuring custom cyberpunk anime graphics, an interactive audio player, tab-switching navigation, and a live signal guestbook. Designed for personal portfolios, character lores, and aesthetic link hubs.
-
----
-
-## File Structure
-
-your-template-folder/
-├── index.html       # The complete website (HTML, CSS, and JS all in one file)
-└── README.md        # Setup guide and instructions
+A dark, editorial bento-box website template featuring cyber/horror-inspired graphics, tab-switching sections, interactive elements, and customizable links. Built for personal pages, character lore hubs, and aesthetic showcases.
 
 ---
 
-## Quick Start Guide
-
-### Step 1: Open the Code
-1. Download or clone this folder.
-2. Open index.html using any code editor (VS Code, Sublime Text, Notepad++, etc.) or a plain text editor.
-
-### Step 2: Customize Your Content
-Inside index.html, look for comments marked with <!-- CHANGE THIS: ... -->. Everything is neatly grouped by section:
-
-* Browser Tab Title: Find <title>...</title> near the top to change the browser tab name.
-* Header & Titles: Look for .header-title and .header-sub to change the main display name and tagline.
-* Updating Links & Socials: Look inside the tab sections (id="tab-dossier", id="tab-comms", etc.) to update button text and destination handles.
-
-### Step 3: Test Locally
-Double-click your index.html file to open it instantly in any web browser (Chrome, Safari, Firefox, Edge). Click through the tabs, test the copy-to-clipboard buttons, and check out the layout live.
+## 📁 What's Included
+* `index.html` — The main layout, sections, text, and interactive scripts.
+* `style.css` — All colors, bento styling, borders, and theme variables (or styles inside `index.html`).
+* `README.md` — This setup and customization guide!
 
 ---
 
-## Changing Colors & Theme
+## 🚀 Getting Started
+1. Download or clone the template files into your project folder (or open them directly in **GitHub Codespaces** / your preferred code editor).
+2. Keep all files in the **same folder** so everything links properly.
+3. Open `index.html` in any web browser (or use a Live Server preview) to see your changes in real time.
 
-To tweak the color palette (e.g., swapping the crimson red accent for purple or steel blue), look at the :root variables at the very top of the <style> block in index.html:
+---
 
+## 🎨 How to Customize Your Template
+
+### 1. Changing Colors & Theme
+Look for the `:root` variables at the top of `style.css` (or at the top of the `<style>` block in `index.html`). Swap out the hex codes to change the background, panels, and accent colors:
+
+```css
 :root {
-  --bg-void: #060607;          /* Outer page background */
-  --bg-panel: #0d0d0f;         /* Box background */
-  --accent-crimson: #9e1b29;   /* Primary accent border/button color */
-  --accent-crimson-bright: #d92638; /* Highlight / hover state color */
+  --bg-void: #060607;
+  --bg-panel: #0d0d0f;
+  --accent-main: #9e1b29;
+  --accent-bright: #d92638;
 }
+```
 
-Simply paste your preferred Hex color codes into those variables, and the entire template will update automatically.
+### 2. Adding Your Graphics & Media
+1. Place your images, banners, or audio files inside your project folder (or a subfolder like `assets/`).
+2. Open `index.html` and look for `<!-- CHANGE THIS: ... -->` comments or media/image tags.
+3. Replace the placeholder file path or URL with your own file name:
+
+```html
+<img src="your-graphic-here.png" alt="Cyber Bento Graphic">
+```
+
+### 3. Editing Text, Tabs & Links
+Open `index.html` and scan for section comments and tab containers:
+* **Tab Title & Headers:** Update `<title>...</title>` at the top and your main display title/tagline text.
+* **Tabs & Sections:** Edit the text inside each section/tab block to fit your character, vibe, or links.
+* **Socials & Buttons:** Replace `href="#"` on links with your real URLs:
+
+```html
+<a href="[https://your-link-here.com](https://your-link-here.com)" target="_blank">Link Name</a>
+```
+
+### 4. Hosting & Going Live
+* **GitHub Pages:** Upload your files to a GitHub repository, open **Settings > Pages**, and publish from your main branch.
+* **Netlify Drop:** Drag and drop your project folder onto Netlify Drop to get a live link right away.
 
 ---
 
-## How to Publish & Host for Free
+## 📜 Terms of Use
+* **You MAY:** Edit the code, colors, fonts, text, and layout for personal use or your own pages.
+* **You MAY NOT:** Resell, redistribute, or claim the base template code as your own work.
+* Please leave the credit/watermark intact!
 
-You can host this site for free in under 2 minutes:
+---
 
-1. GitHub Pages: Create a public GitHub repository, upload your index.html file, go to your repository Settings > Pages, and set the source branch to main. Your site will go live instantly.
-2. Netlify Drop: Drag and drop your project folder onto Netlify Drop (https://drop.netlify.com/), and it will give you a live shareable URL right away.
+*Need help or have questions? Feel free to reach out!*
