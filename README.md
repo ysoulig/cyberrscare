@@ -1,5 +1,5 @@
 # 🩸 Cyber // Bento Website Template
-*Template made by AJ*
+ 
 
 A dark, editorial bento-box website template featuring cyber/horror-inspired graphics, tab-switching sections, interactive elements, and customizable links. Built for personal pages, character lore hubs, and aesthetic showcases.
 
